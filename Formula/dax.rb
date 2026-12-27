@@ -1,8 +1,8 @@
 class Dax < Formula
   desc "Customizable Unix shell with interactive features and Janet scripting"
   homepage "https://dax.nascentlab.dev/"
-  url "https://github.com/sameepkat/Dax/archive/refs/tags/v2.5.0.tar.gz"
-  sha256 "20f519e46b0326cbec3aeff7dacd2eb34c44cd624245230ce83f92dec65f6496"
+  url "https://github.com/sameepkat/Dax/archive/refs/tags/v2.6.0.tar.gz"
+  sha256 "616da340b2ac0e85685e7abce830318f26ccd9610b31c24810fbb62e944d8fc7"
   license any_of: ["GPL-3.0-or-later", "MIT"]
   head "https://github.com/sameepkat/Dax.git", branch: "master"
 
